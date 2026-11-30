@@ -1,5 +1,121 @@
-// Reels shown on reels.html, newest first by 'added'. Rebuilt Nov. 14, 2026; updated Nov. 23, 2026.
+// Reels shown on reels.html, newest first by 'added'. Rebuilt Nov. 14, 2026; updated Nov. 30, 2026.
 var REELS = [
+{
+ "file": "2026-11-weber-county-ice-90-days-vs-1000-days-immigration-court-wait.mp4",
+ "title": "90 days to stay, 1,764 days to get a hearing date: immigration court waits",
+ "tags": [
+  "Immigration court",
+  "TRAC",
+  "Visa Waiver",
+  "Asylum",
+  "Weber County Sheriff"
+ ],
+ "topic": "law enforcement and immigration",
+ "added": "2026-11-30",
+ "length": "0:26",
+ "ran": "Mon., Nov. 30, 7:00 AM (scheduled)",
+ "note": "Dark melancholy piano, no voice. Source: TRAC, Syracuse University, immigration court records through Sept. 2026",
+ "story": "https://weber-county-hive.github.io/Transparency/weber-county-ice-agreement.html"
+},
+{
+ "file": "2026-11-weber-county-2027-budget-federal-immigration-235000-sheriff-jail.mp4",
+ "title": "Weber County's 2027 budget has $235,000 in \"Federal Immigration\" lines",
+ "tags": [
+  "2027 budget",
+  "Weber County Jail",
+  "Weber County Sheriff",
+  "Federal Immigration"
+ ],
+ "topic": "law enforcement and immigration",
+ "added": "2026-11-30",
+ "length": "0:25",
+ "ran": "Mon., Nov. 30, 9:00 AM (scheduled)",
+ "note": "Dark melancholy piano, no voice. Source: Weber County 2027 Tentative Budget, pages 39 and 41",
+ "story": "https://weber-county-hive.github.io/Transparency/weber-county-ice-agreement.html"
+},
+{
+ "file": "2026-11-weber-county-sheriff-287g-traffic-stops-ice-custody-data-2026.mp4",
+ "title": "Weber County 287(g): 404 encounters, 93 people taken into ICE custody",
+ "tags": [
+  "287(g)",
+  "Weber County Sheriff",
+  "Ryan Arbon",
+  "ICE",
+  "Traffic stops"
+ ],
+ "topic": "law enforcement and immigration",
+ "added": "2026-11-30",
+ "length": "0:24",
+ "ran": "Mon., Nov. 30, 11:00 AM (scheduled)",
+ "note": "Dark melancholy piano, no voice. Sources: Weber County Sheriff's numbers via KUER; ICE data via the Deportation Data Project",
+ "story": "https://weber-county-hive.github.io/Transparency/weber-county-ice-agreement.html"
+},
+{
+ "file": "2026-11-ice-detention-cost-per-bed-per-day-utah-jails-private-prisons.mp4",
+ "title": "What ICE pays per person, per day, to hold people in jails and private prisons",
+ "tags": [
+  "ICE detention",
+  "Utah jails",
+  "GEO Group",
+  "CoreCivic"
+ ],
+ "topic": "law enforcement and immigration",
+ "added": "2026-11-30",
+ "length": "0:27",
+ "ran": "Mon., Nov. 30, 1:00 PM (scheduled)",
+ "note": "Dark melancholy piano, no voice. Sources: Brennan Center; GAO via Axios; KUER; NPR; DHS via CBS News",
+ "story": "https://weber-county-hive.github.io/Transparency/weber-county-ice-agreement.html"
+},
+{
+ "file": "2026-11-immigration-poll-87-percent-claim-what-polls-asked-pew-harvard-harris.mp4",
+ "title": "The \"87% agree\" claim: what immigration polls actually asked",
+ "tags": [
+  "Polls",
+  "Pew Research Center",
+  "Harvard CAPS/Harris",
+  "287(g)"
+ ],
+ "topic": "law enforcement and immigration",
+ "added": "2026-11-30",
+ "length": "0:25",
+ "ran": "Mon., Nov. 30, 3:00 PM (scheduled)",
+ "note": "Dark melancholy piano, no voice. Sources: Harvard CAPS/Harris; Pew Research Center",
+ "story": "https://weber-county-hive.github.io/Transparency/weber-county-ice-agreement.html"
+},
+{
+ "file": "2026-11-weber-county-commission-ice-agreement-questions-to-ask-contact.mp4",
+ "title": "Questions to ask the Weber County Commission about the ICE agreement, with contacts",
+ "tags": [
+  "Gage Froerer",
+  "Sharon Bolos",
+  "Jim Harvey",
+  "Jon Beesley",
+  "Duane Kearsley",
+  "2027 budget"
+ ],
+ "topic": "law enforcement and immigration",
+ "added": "2026-11-30",
+ "length": "0:55",
+ "ran": "Mon., Nov. 30, 5:00 PM (scheduled)",
+ "note": "Dark melancholy piano, no voice. Contacts: Weber County Commission web pages; incoming commissioners' state candidate filings",
+ "story": "https://weber-county-hive.github.io/Transparency/weber-county-ice-agreement.html"
+},
+{
+ "file": "2026-11-weber-county-sheriff-287g-ice-questions-to-ask-contact.mp4",
+ "title": "Questions to ask the Weber County Sheriff's Office about the ICE agreement, with contacts",
+ "tags": [
+  "Weber County Sheriff",
+  "Ryan Arbon",
+  "287(g)",
+  "GRAMA"
+ ],
+ "topic": "law enforcement and immigration",
+ "added": "2026-11-30",
+ "length": "0:36",
+ "ran": "Mon., Nov. 30, 7:00 PM (scheduled)",
+ "note": "Dark melancholy piano, no voice. Contacts: Weber County Sheriff's Office web page",
+ "story": "https://weber-county-hive.github.io/Transparency/weber-county-ice-agreement.html"
+},
  {
   "file": "2026-11-public-notice-watch-reel.mp4",
   "title": "Public Notice Watch: 13 notices since October, and where each one stands",
